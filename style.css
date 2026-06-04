@@ -1,0 +1,91 @@
+/* Configuração da Página */
+body {
+    background-color: #0b113a;
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* O Painel Branco */
+.settings-card {
+    background-color: #f0f3f7;
+    width: 320px;
+    padding: 35px;
+    border-radius: 40px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+}
+
+.title {
+    color: #3498db;
+    font-size: 26px;
+    margin-top: 0;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+/* Linhas de Opções */
+.setting-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.label-text {
+    font-weight: 700;
+    font-size: 18px;
+    color: #000;
+}
+
+/* --- O SWITCH (BOTÃO) --- */
+.toggle-switch {
+    position: relative;
+    display: inline-block;
+    width: 46px;
+    height: 26px;
+}
+
+.toggle-switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+/* O trilho (fundo do botão) */
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-color: #ffffff;
+    transition: 0.4s;
+    border-radius: 34px;
+    /* Efeito de profundidade sutil */
+    box-shadow: inset 0 2px 5px rgba(0,0,0,0.15);
+}
+
+/* A bolinha deslizante */
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 18px;
+    width: 18px;
+    left: 4px;
+    bottom: 4px;
+    background-color: #e0e0e0;
+    transition: 0.4s;
+    border-radius: 50%;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+/* Cor quando ATIVADO */
+input:checked + .slider {
+    background-color: #3498db;
+}
+
+input:checked + .slider:before {
+    transform: translateX(20px);
+    background-color: #ffffff;
+}
